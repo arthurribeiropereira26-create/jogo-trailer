@@ -1,0 +1,12 @@
+PEGA O TRAILER!
+
+Como jogar: extraia o ZIP e abra o index.html no navegador.
+Precisa de internet (a biblioteca 3D Three.js é carregada de fora).
+Telefone: arraste para dirigir, segure Nitro, toque em Jogar pneu.
+Computador: setas para dirigir e nitro, espaço joga o pneu, Enter avança.
+
+Pastas:
+  css/     aparência da página
+  js/      código do jogo (a ordem de carregamento está no index.html)
+  assets/  cópias das imagens. O jogo usa as de js/imagens.js; trocar só o
+           arquivo em assets/ não muda o jogo.
